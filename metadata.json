@@ -1,0 +1,7 @@
+{
+  "name": "English Professor Orb",
+  "description": "A futuristic AI English tutor with a reactive voice interface and immersive animations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
